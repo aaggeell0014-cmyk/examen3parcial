@@ -1,0 +1,68 @@
+/* CONTENEDOR */
+.datos {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* NOMBRE EN ROJO Y TAMAÑO 15 */
+.label-nombre,
+.dato-nombre {
+    color: red;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* LICENCIATURA EN MORADO TAMAÑO 13 */
+.label-lic,
+.lic {
+    color: purple;
+    font-size: 13px;
+}
+
+/* GRUPO EN MORADO TAMAÑO 10 */
+.label-grupo,
+.grupo {
+    color: purple;
+    font-size: 10px;
+}
+
+/* MATRÍCULA NEGRA */
+.label-mat,
+.matricula {
+    color: black;
+    font-size: 11px;
+}
+
+/* ASIGNATURA */
+.label-asig,
+.asig {
+    font-size: 11px;
+}
+
+/* TÍTULOS EN ROJO */
+.titulo-rojo {
+    color: red;
+}
+
+/* EL RESTO SE QUEDA IGUAL */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #27ae60;
+}

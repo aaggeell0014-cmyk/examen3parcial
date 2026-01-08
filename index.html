@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <div class="datos">
+    <span class="label-nombre">Nombre:</span>
+    <span class="dato-nombre">Angel Emmanuel Martinez Garcia </span><br>
+
+    <span class="label-lic">Licenciatura:</span>
+    <span class="lic">Informática</span><br>
+
+    <span class="label-grupo">Grupo:</span>
+    <span class="grupo">LI111</span><br>
+
+    <span class="label-mat">Matrícula:</span>
+    <span class="matricula">17250081</span><br>
+
+    <span class="label-asig">Asignatura:</span>
+    <span class="asig">Fundamentos de Programación</span>
+</div>
+
+<section class="card">
+    <h2 class="titulo-rojo">Apertura y Lectura de Archivo</h2>
+    <input type="file" id="archivo">
+    <br>
+    <button type="button" onclick="leerArchivo()">Leer archivo</button>
+    <pre id="contenido"></pre>
+</section>
+
+<section class="card">
+    <h2 class="titulo-rojo">Escritura de Archivo</h2>
+    <textarea id="texto" placeholder="Escribe aquí tu texto..."></textarea>
+    <br>
+    <button type="button" onclick="guardarArchivo()">Guardar archivo</button>
+</section>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
